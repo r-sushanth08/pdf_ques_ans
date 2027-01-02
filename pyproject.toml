@@ -8,6 +8,7 @@ dependencies = [
     "faiss-cpu>=1.16.1",
     "fastapi>=0.162.5",
     "httpx>=0.29.0",
+    "numpy>=2.2.6",
     "pydantic>=2.14.4",
     "pymupdf>=1.28.2",
     "python-dotenv>=1.2.5",
